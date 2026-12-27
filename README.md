@@ -2,7 +2,7 @@
 
 Run three synthetic signups through the [Maskbreak evaluation API](https://docs.maskbreak.com/api/evaluate). No Maskbreak account, API key setup or environment variables are required.
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fsentinelsup%2Fmaskbreak-nextjs)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fmaskbreak-labs%2Fmaskbreak-nextjs)
 
 ## Run locally
 
